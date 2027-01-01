@@ -156,6 +156,35 @@
     "selected": false
   },
   {
+    "title": "aeon: a Python Toolkit for Learning from Time Series",
+    "translated_title": "",
+    "authors": [
+      "Matthew Middlehurst",
+      "Ali Ismail-Fawaz",
+      "Antoine Guillaume",
+      "Christopher Holder",
+      "David Guijo-Rubio",
+      "Guzal Bulatova",
+      "Leonidas Tsaprounis",
+      "Lukasz Mentel",
+      "Martin Walter",
+      "Patrick Schäfer",
+      "Anthony Bagnall"
+    ],
+    "year": 2024,
+    "venue": "Journal of Machine Learning Research",
+    "type": "Journal article",
+    "doi": "",
+    "isbn": "",
+    "pmid": "",
+    "arxiv": "",
+    "url": "https://www.jmlr.org/papers/v25/23-1444.html",
+    "preprint_url": "",
+    "orcid_put_code": 235452105,
+    "source": "ORCID",
+    "selected": false
+  },
+  {
     "title": "A review and evaluation of elastic distance functions for time series clustering",
     "translated_title": "",
     "authors": [
